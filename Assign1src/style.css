@@ -1,0 +1,149 @@
+
+:root {
+  --gold: #b5860d;
+  --gold-light: #d4a630;
+  --gold-bg: #faf6ec;
+  --dark: #1a1a2e;
+  --dark-sec: #16213e;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  color: #333;
+  background: #fdfdfd;
+}
+
+/* Navbar */
+.navbar {
+  background: var(--dark) ;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  color: var(--gold) ;
+  font-size: 1.4rem;
+}
+
+.nav-link {
+  color: #ccc ;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--gold-light);
+}
+
+.nav-link.active {
+  border-bottom: 2px solid var(--gold);
+}
+
+.hero {
+  background: linear-gradient(135deg, var(--dark) 0%, var(--dark-sec) 100%);
+  color: #fff;
+  padding: 80px 0;
+}
+
+.hero h1 {
+  font-weight: 700;
+}
+
+.hero .lead {
+  color: #ccc;
+}
+
+.section-title {
+  color: var(--dark);
+  font-weight: 700;
+  border-bottom: 3px solid var(--gold);
+  display: inline-block;
+  padding-bottom: 6px;
+  margin-bottom: 24px;
+}
+
+.profile-img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid var(--gold);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+}
+
+.card {
+  border: none;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: #fff;
+  border: none;
+  font-weight: 600;
+}
+
+.btn-gold:hover {
+  background: var(--gold-light);
+  color: #fff;
+}
+
+.btn-outline-gold {
+  border: 2px solid var(--gold);
+  color: var(--gold);
+  font-weight: 600;
+}
+
+.btn-outline-gold:hover {
+  background: var(--gold);
+  color: #fff;
+}
+
+.table thead {
+  background: var(--dark);
+  color: #fff;
+}
+
+footer {
+  background: var(--dark);
+  color: #aaa;
+}
+
+footer a {
+  color: var(--gold-light);
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.form-control:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 0.2rem rgba(181, 134, 13, 0.25);
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 350px;
+  border: 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+}
+
+.badge-gold {
+  background: var(--gold);
+  color: #fff;
+}
+
+.page-content {
+  min-height: 60vh;
+}
